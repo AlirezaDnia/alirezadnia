@@ -1,76 +1,87 @@
-<h1 align="center">Hi, I'm Alireza DavoodiNia 👋</h1>
-<h3 align="center">Tech Lead & Consultant | Bridge Between Code & Business. Building Apps & AI-Driven Solutions.</h3>
+<div align="center">
+Hi, I'm Alireza Davoodinia 👋
+[!Typing SVG](https://git.io/typing-svg)
+Tech Lead & Consultant — turning code into business growth.
+مجموعه علیرضا داوودینیا — استودیو خدمات وب و هوش مصنوعی
+[!Website](https://davoodinia.ir)
+[!LinkedIn](https://www.linkedin.com/in/alirezadavoodinia/)
+[!Instagram](https://www.instagram.com/Davoodinia_ai)
+[!Email](mailto:alirezadevcom@gmail.com)
+!Profile Views
+!Followers
+</div>
 
-<p align="center">
-  <a href="https://alirezadev.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-alirezadev.com-blue?style=for-the-badge&logo=google-chrome"></a>
-  <a href="https://medium.com/@alirezadevcom" target="_blank"><img src="https://img.shields.io/badge/Blog-Medium-black?style=for-the-badge&logo=medium"></a>
-  <a href="https://www.linkedin.com/in/alirezadavoodinia/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Alireza%20DavoodiNia-blue?style=for-the-badge&logo=linkedin"></a>
-</p>
+🧠 About Me
+I'm a product-minded Tech Lead with 15+ years building for the web. I don't write code for its own sake — I build systems that solve real business problems: faster stores, fewer empty appointments, and products people actually use.
+🔭 Right now: shipping Persian WordPress plugins for the Iranian market, an AI clinic secretary, and a family of Persian games
+🏢 Studio: مجموعه علیرضا داوودینیا — web services & AI studio
+🎮 Games: Persian word, film & match-3 games — played in Persian, built for Persian speakers
+💬 Ask me about: WordPress, WooCommerce, PHP, AI Agents & RAG, Laravel, System Architecture, Linux / Docker
 
----
+🚀 What I'm Building in 2026
+Project
+What it is
+Status
+🛒 Ghesti Commerce
+WooCommerce plugin — per-installment prices with Iranian BNPL providers (SnappPay, DigiPay, TorobPay, AzkiVam, Tara)
+🟢 v1.0 — Repo
+💬 Tamasino
+Floating contact & chat buttons for WordPress — Eitaa, Soroush, Rubika, WhatsApp & more
+🟢 v1.0 — Repo
+🏥 AI Clinic Secretary
+RAG chatbot for beauty & dental clinics — answers only from the clinic's own documents, books appointments, sends reminders
+🟡 Pilot phase
+🎲 Agh Houshang
+Persian proverb & poetry guessing game — 40 levels, emoji clues
+🟢 Published on Myket
+🎬 Jamshid Actor
+Guess the film from emoji clues — 30 levels, Iranian & world cinema
+🟢 v1.0
+💎 Ganjineh Simurgh
+Iranian mythological match-3 — 120 levels across 12 ancient places
+🟡 In development
+🔤 Living Persian Letters
+Educational game for kids under 7 — Persian letters come alive
+🟡 Prototype
 
-## 🧠 About Me
+🛠️ Tech Stack
+<div align="center">
+!PHP
+!WordPress
+!WooCommerce
+!Laravel
+!JavaScript
+!TypeScript
+!React
+!Next.js
+!Node.js
+!PostgreSQL
+!Docker
+!Linux
+!Cloudflare
+!OpenAI
+</div>
 
-I am a product-minded Tech Lead and Consultant who believes code should directly serve business growth. I bridge the gap between business strategy and robust technical execution. I specialize in transforming workflows into modern digital experiences, optimizing high-performance web architectures, and integrating pragmatic AI solutions into production-ready platforms.
+📊 GitHub Stats
+<div align="center">
+!Alireza's GitHub Stats
+!Top Languages
+!GitHub Streak
+</div>
 
-- 🔭 **Current Focus:** Consulting digital businesses on scaling, modernizing monolithic setups, and launching AI-driven automations.
-- 🌐 **Infrastructure & Products:** Architecting matrix-based communication setups and high-performance server deployments (Nginx/Docker).
-- ✍️ **Thought Leadership:** Writing about system architecture, the Attention Economy, and the intersection of tech and business sociology on Medium.
-- 💬 **Ask me about:** `System Architecture`, `AI Agents & Vector Searches`, `Laravel`, `Modern Web Frameworks`, `Cloudflare Workers`, `Linux/Docker`
+🧭 Philosophy
+“Code is not just syntax — it's strategy, empathy, and business revenue.”
+I build clean, maintainable systems that remove real friction — no corporate fluff, no features nobody asked for. If it doesn't move the business, it doesn't ship.
 
----
+📬 Let's Connect
+<div align="center">
+Have a WordPress site that needs support, a plugin, or AI? Let's talk.
+[!Website](https://davoodinia.ir)
+[!LinkedIn](https://www.linkedin.com/in/alirezadavoodinia/)
+[!Instagram](https://www.instagram.com/Davoodinia_ai)
+</div>
 
-## 🛠️ Tech Stack & Architecture
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,linux,js,nextjs,docker,ts,postgres,wordpress,react,cloudflare" />
-</p>
-
----
-
-## 📦 Featured Projects & Case Studies
-
-<table>
-  <tr>
-    <td><strong>🤖 AI & Automation Engines</strong></td>
-    <td>Pragmatic AI integrations, including automated LLM pipeline summaries powered by serverless architectures (Cloudflare Workers) and custom API triggers.</td>
-    <td><a href="https://github.com/AlirezaDnia?tab=repositories" target="_blank">View Code</a></td>
-  </tr>
-  <tr>
-    <td><strong>💳 FinTech & E-Commerce Core</strong></td>
-    <td>Customized financial scheduling and modular commerce infrastructure designed to scale business sales processes seamlessly.</td>
-    <td><a href="https://github.com/AlirezaDnia?tab=repositories" target="_blank">View Code</a></td>
-  </tr>
-  <tr>
-    <td><strong>🔐 Sharebox.ir</strong></td>
-    <td>A secure platform and dedicated infrastructure for managing and sharing digital assets.</td>
-    <td><a href="https://sharebox.ir" target="_blank">Live Site</a></td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alirezadnia&show_icons=true&theme=transparent" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alirezadnia&layout=compact&theme=transparent" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alirezadnia&theme=transparent" />
-</p>
-
----
-
-## 🧭 Philosophy
-
-> “Code is not just syntax — it’s strategy, empathy, and business revenue.”
-
-I believe in writing clean, maintainable architecture that solves actual user friction. My approach eliminates corporate fluff to deliver real tech that scales business outcomes.
-
----
-
-## 📬 Let's Connect
-
-<p align="center">
-  <a href="mailto:alirezadevcom@gmail.com"><img src="https://img.shields.io/badge/Email-alirezadevcom@gmail.com-red?style=for-the-badge&logo=gmail"></a>
-  <a href="https://www.linkedin.com/in/alirezadavoodinia/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-</p>
+<div align="center">
+!Snake animation
+© 2026 Alireza Davoodinia — davoodinia.ir
+</div>
